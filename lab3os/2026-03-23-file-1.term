@@ -1,0 +1,4 @@
+gcc program.c -o program
+./program
+gcc program.c -o program
+./program
